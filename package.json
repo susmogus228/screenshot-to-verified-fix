@@ -1,0 +1,13 @@
+{
+  "name":"screenshot-to-verified-fix",
+  "private":true,
+  "version":"1.0.0",
+  "description":"Reproduce one reported web UI defect and keep a portable regression test.",
+  "engines":{"node":">=20"},
+  "scripts":{
+    "demo":"node skills/screenshot-to-verified-fix/scripts/demo.mjs",
+    "test":"node --test tests/suite.test.mjs",
+    "package":"python tools/package.py"
+  },
+  "devDependencies":{"playwright":"1.66.0"}
+}

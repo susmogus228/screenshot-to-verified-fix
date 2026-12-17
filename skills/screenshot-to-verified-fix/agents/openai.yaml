@@ -1,0 +1,4 @@
+interface:
+  display_name: "Screenshot to Verified Fix"
+  short_description: "Reproduce a UI bug and leave a failing-then-passing test"
+  default_prompt: "Use $screenshot-to-verified-fix to reproduce this screenshot bug locally, fix it, and show the before and after evidence."

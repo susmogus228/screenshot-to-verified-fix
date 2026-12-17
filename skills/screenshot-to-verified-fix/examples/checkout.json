@@ -1,0 +1,15 @@
+{
+  "url": "http://127.0.0.1:4173/",
+  "observed": "On the 320 px order summary the payment button covers the total.",
+  "expected": "The full amount and payment button stay separate and the button receives clicks.",
+  "width": 320,
+  "height": 520,
+  "nearby": [340, 390, 768],
+  "ready": "#total",
+  "issue": {"kind": "separate", "target": "#total", "other": "#pay"},
+  "guards": [
+    {"kind": "reachable", "target": "#pay"},
+    {"kind": "text", "target": "#total", "value": "$1,249.00"},
+    {"kind": "pageFits", "target": "#pay"}
+  ]
+}
